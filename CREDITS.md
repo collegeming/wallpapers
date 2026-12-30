@@ -5,7 +5,7 @@
 | 来源仓库 | 许可 | 收录 |
 | --- | --- | ---: |
 | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | MIT（仓库）；原图版权归原作者 | 18 |
-| [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | MIT（仓库）；原图版权归原作者 | 3 |
+| [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | MIT（仓库）；原图版权归原作者 | 5 |
 | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | 仓库未声明 LICENSE；按上游说明仅供个人桌面使用 | 14 |
 | [ind4skylivey/curated-wallpapers](https://github.com/ind4skylivey/curated-wallpapers) | 上游标注 NOASSERTION；详见上游仓库 | 2 |
 | [ech678/wallpaper-collection](https://github.com/ech678/wallpaper-collection) | 仓库未声明 LICENSE；原图版权归原作者 | 9 |
@@ -38,11 +38,13 @@
 | `frost_lake.webp` | `nature` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `Catppuccin/Nature & Landscapes/excalibur-lake.jpg` |
 | `lighthouse_storm.webp` | `nature` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `Catppuccin/Urban & Architecture/lighthouse.jpg` |
 | `mountain_valley_mist.webp` | `nature` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `Catppuccin/Nature & Landscapes/nature-valley-1.jpg` |
+| `river.webp` | `nature` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/river.png` |
 | `turquoise_cabin.webp` | `nature` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/art-lake.png` |
 | `blood_moon_ruin.webp` | `anime-fantasy` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/15)Blood Moon Over Ruin.png` |
 | `fantasy_town.webp` | `anime-fantasy` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `Catppuccin/Fantasy & Mythology/fantasy-city.jpg` |
 | `forest_rider.webp` | `anime-fantasy` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `One Dark/Gaming (BOTW)/od_botw_saddled.jpg` |
 | `glow_forest.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/landscape2.jpg` |
+| `mountains.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/mountains.png` |
 | `rooftop_smoking_girl.webp` | `anime-fantasy` | [ech678/wallpaper-collection](https://github.com/ech678/wallpaper-collection) | `rooftop_smoking_girl.webp` |
 | `sentinel_tower.webp` | `anime-fantasy` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/14)Sentinel.jpg` |
 | `tiderift_shore.webp` | `anime-fantasy` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/06)Tiderift.jpg` |

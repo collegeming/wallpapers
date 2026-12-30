@@ -1,7 +1,7 @@
 {
   "name": "collegeming/wallpapers",
   "description": "Curated static wallpapers, organised by style and content.",
-  "count": 46,
+  "count": 48,
   "categories": {
     "night-city": {
       "title": "夜景都市",
@@ -16,12 +16,12 @@
     "nature": {
       "title": "自然风光",
       "description": "蓝紫暮色、青绿山谷、森林、湖泊与海岸",
-      "count": 11
+      "count": 12
     },
     "anime-fantasy": {
       "title": "动漫奇幻",
       "description": "动画/游戏感插画、发光森林、奇幻海岸与冒险远景",
-      "count": 10
+      "count": 11
     },
     "cozy-life": {
       "title": "温馨生活",
@@ -377,6 +377,20 @@
       "license": "MIT（仓库）；原图版权归原作者"
     },
     {
+      "file": "river.webp",
+      "title": "river",
+      "category": "nature",
+      "path": "wallpapers/nature/river.webp",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 376650,
+      "sha256": "746d56b6921793a4e7cb65e1305e98684f0d0ef034a6fbd27faeeaa9491a5a0f",
+      "source_repo": "D3Ext/aesthetic-wallpapers",
+      "source_path": "images/river.png",
+      "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/river.png",
+      "license": "MIT（仓库）；原图版权归原作者"
+    },
+    {
       "file": "turquoise_cabin.webp",
       "title": "turquoise cabin",
       "category": "nature",
@@ -444,6 +458,20 @@
       "source_repo": "D3Ext/aesthetic-wallpapers",
       "source_path": "images/landscape2.jpg",
       "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/landscape2.jpg",
+      "license": "MIT（仓库）；原图版权归原作者"
+    },
+    {
+      "file": "mountains.webp",
+      "title": "mountains",
+      "category": "anime-fantasy",
+      "path": "wallpapers/anime-fantasy/mountains.webp",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 269782,
+      "sha256": "a693b4c618fa3ad8288bd01a321fc085a081f5ec85c65ca7a0d68f73cbe5aa7a",
+      "source_repo": "D3Ext/aesthetic-wallpapers",
+      "source_path": "images/mountains.png",
+      "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/mountains.png",
       "license": "MIT（仓库）；原图版权归原作者"
     },
     {
