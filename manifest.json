@@ -1,7 +1,7 @@
 {
   "name": "collegeming/wallpapers",
   "description": "Curated static wallpapers, organised by style and content.",
-  "count": 48,
+  "count": 38,
   "categories": {
     "night-city": {
       "title": "夜景都市",
@@ -11,17 +11,17 @@
     "japanese": {
       "title": "日式和风",
       "description": "富士山、寺社、鸟居、日本街巷与路边小店",
-      "count": 6
+      "count": 4
     },
     "nature": {
       "title": "自然风光",
       "description": "蓝紫暮色、青绿山谷、森林、湖泊与海岸",
-      "count": 12
+      "count": 9
     },
     "anime-fantasy": {
       "title": "动漫奇幻",
       "description": "动画/游戏感插画、发光森林、奇幻海岸与冒险远景",
-      "count": 11
+      "count": 8
     },
     "cozy-life": {
       "title": "温馨生活",
@@ -31,7 +31,7 @@
     "scifi-cyber": {
       "title": "科幻赛博",
       "description": "雨夜高架、机械感都市与科幻载具",
-      "count": 3
+      "count": 1
     },
     "space-abstract": {
       "title": "星空抽象",
@@ -167,20 +167,6 @@
       "license": "仓库未声明 LICENSE；原图版权归原作者"
     },
     {
-      "file": "japan_alley_night.webp",
-      "title": "japan alley night",
-      "category": "japanese",
-      "path": "wallpapers/japanese/japan_alley_night.webp",
-      "width": 3840,
-      "height": 2160,
-      "bytes": 650308,
-      "sha256": "9c49731ac093c85e9877e5a7d2d181124754a209a2908cc8fa0a91ea419ce8fd",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Urban & Architecture/japan-alley.png",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Urban%20%26%20Architecture/japan-alley.png",
-      "license": "MIT（仓库）；原图版权归原作者"
-    },
-    {
       "file": "lawson_fuji.webp",
       "title": "lawson fuji",
       "category": "japanese",
@@ -193,20 +179,6 @@
       "source_path": "lawson_fuji.webp",
       "source_url": "https://github.com/ech678/wallpaper-collection/blob/master/lawson_fuji.webp",
       "license": "仓库未声明 LICENSE；原图版权归原作者"
-    },
-    {
-      "file": "temple_dusk.webp",
-      "title": "temple dusk",
-      "category": "japanese",
-      "path": "wallpapers/japanese/temple_dusk.webp",
-      "width": 3840,
-      "height": 2160,
-      "bytes": 486064,
-      "sha256": "46359eef2abe8c76055426d36aac17977e7f7a66920dc70020735824a7762a2f",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Urban & Architecture/temple.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Urban%20%26%20Architecture/temple.jpg",
-      "license": "MIT（仓库）；原图版权归原作者"
     },
     {
       "file": "torii_dusk.webp",
@@ -235,20 +207,6 @@
       "source_path": "vending_machine_yotei.webp",
       "source_url": "https://github.com/ech678/wallpaper-collection/blob/master/vending_machine_yotei.webp",
       "license": "仓库未声明 LICENSE；原图版权归原作者"
-    },
-    {
-      "file": "blue_meadow.webp",
-      "title": "blue meadow",
-      "category": "nature",
-      "path": "wallpapers/nature/blue_meadow.webp",
-      "width": 2912,
-      "height": 1632,
-      "bytes": 1084352,
-      "sha256": "1850897b9a945364515a6e7171f7928e8a27c43601363c19ff1f5201d4055b62",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Nature & Landscapes/blue-landscape.png",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Nature%20%26%20Landscapes/blue-landscape.png",
-      "license": "MIT（仓库）；原图版权归原作者"
     },
     {
       "file": "dark_forest_path.webp",
@@ -307,20 +265,6 @@
       "license": "MIT（仓库）；原图版权归原作者"
     },
     {
-      "file": "fern_boardwalk.webp",
-      "title": "fern boardwalk",
-      "category": "nature",
-      "path": "wallpapers/nature/fern_boardwalk.webp",
-      "width": 3840,
-      "height": 2640,
-      "bytes": 909914,
-      "sha256": "3c744d1d4247e66426b1035f09b8b369129f7f2fdc26aeecf14194b9f0ae3100",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "One Dark/Nature & Landscapes/od_trail.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/One%20Dark/Nature%20%26%20Landscapes/od_trail.jpg",
-      "license": "MIT（仓库）；原图版权归原作者"
-    },
-    {
       "file": "forest_fog.webp",
       "title": "forest fog",
       "category": "nature",
@@ -360,20 +304,6 @@
       "source_repo": "SleepyCatHey/CozyPixels",
       "source_path": "Catppuccin/Urban & Architecture/lighthouse.jpg",
       "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Urban%20%26%20Architecture/lighthouse.jpg",
-      "license": "MIT（仓库）；原图版权归原作者"
-    },
-    {
-      "file": "mountain_valley_mist.webp",
-      "title": "mountain valley mist",
-      "category": "nature",
-      "path": "wallpapers/nature/mountain_valley_mist.webp",
-      "width": 3840,
-      "height": 2160,
-      "bytes": 1589972,
-      "sha256": "df0e313636a0ff2a197f536f522634996fa14c3d1e536556ac2237d531580104",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Nature & Landscapes/nature-valley-1.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Nature%20%26%20Landscapes/nature-valley-1.jpg",
       "license": "MIT（仓库）；原图版权归原作者"
     },
     {
@@ -417,20 +347,6 @@
       "source_path": "Aesthetic/15)Blood Moon Over Ruin.png",
       "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/15%29Blood%20Moon%20Over%20Ruin.png",
       "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
-    },
-    {
-      "file": "fantasy_town.webp",
-      "title": "fantasy town",
-      "category": "anime-fantasy",
-      "path": "wallpapers/anime-fantasy/fantasy_town.webp",
-      "width": 3200,
-      "height": 1800,
-      "bytes": 1211322,
-      "sha256": "d9c0861d0ab6222dfa460e02a4911c43654fb6bbe75435bc12a5924f338e3ab4",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Fantasy & Mythology/fantasy-city.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Fantasy%20%26%20Mythology/fantasy-city.jpg",
-      "license": "MIT（仓库）；原图版权归原作者"
     },
     {
       "file": "forest_rider.webp",
@@ -514,34 +430,6 @@
       "source_repo": "AbegAshford/rice-walls",
       "source_path": "Aesthetic/06)Tiderift.jpg",
       "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/06%29Tiderift.jpg",
-      "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
-    },
-    {
-      "file": "twilight_cliff.webp",
-      "title": "twilight cliff",
-      "category": "anime-fantasy",
-      "path": "wallpapers/anime-fantasy/twilight_cliff.webp",
-      "width": 3840,
-      "height": 2160,
-      "bytes": 1524242,
-      "sha256": "d5cd6b28a51ccf275f02d3432921e588db3c816f60312716ad2bb1f612561a63",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "One Dark/Gaming (BOTW)/od_botw.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/One%20Dark/Gaming%20%28BOTW%29/od_botw.jpg",
-      "license": "MIT（仓库）；原图版权归原作者"
-    },
-    {
-      "file": "underglow_valley.webp",
-      "title": "underglow valley",
-      "category": "anime-fantasy",
-      "path": "wallpapers/anime-fantasy/underglow_valley.webp",
-      "width": 3072,
-      "height": 1536,
-      "bytes": 603524,
-      "sha256": "4000e5c6ad7367cbfb679ef30eda7dbde0fa6572d6898f7c9e0840e44d317435",
-      "source_repo": "AbegAshford/rice-walls",
-      "source_path": "Aesthetic/03)Underglow.jpg",
-      "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/03%29Underglow.jpg",
       "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
     },
     {
@@ -640,34 +528,6 @@
       "source_repo": "D3Ext/aesthetic-wallpapers",
       "source_path": "images/tree-house.png",
       "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/tree-house.png",
-      "license": "MIT（仓库）；原图版权归原作者"
-    },
-    {
-      "file": "neon_monochrome_city.webp",
-      "title": "neon monochrome city",
-      "category": "scifi-cyber",
-      "path": "wallpapers/scifi-cyber/neon_monochrome_city.webp",
-      "width": 3840,
-      "height": 2160,
-      "bytes": 298738,
-      "sha256": "628b9e7c3f9edeb95a476d065b6133e1db3f65a5c19cc4029c4ed41ecfa715e2",
-      "source_repo": "AbegAshford/rice-walls",
-      "source_path": "Aesthetic/02)Neon Monochrome.png",
-      "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/02%29Neon%20Monochrome.png",
-      "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
-    },
-    {
-      "file": "platform_rain.webp",
-      "title": "platform rain",
-      "category": "scifi-cyber",
-      "path": "wallpapers/scifi-cyber/platform_rain.webp",
-      "width": 2750,
-      "height": 1546,
-      "bytes": 1357006,
-      "sha256": "eb344355711a3eb92c3080534490bf133e1cb33114e59645b716f4254e911c39",
-      "source_repo": "SleepyCatHey/CozyPixels",
-      "source_path": "Catppuccin/Urban & Architecture/platform.jpg",
-      "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Urban%20%26%20Architecture/platform.jpg",
       "license": "MIT（仓库）；原图版权归原作者"
     },
     {
