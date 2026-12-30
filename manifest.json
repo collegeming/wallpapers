@@ -1,7 +1,7 @@
 {
   "name": "collegeming/wallpapers",
   "description": "Curated static wallpapers, organised by style and content.",
-  "count": 38,
+  "count": 39,
   "categories": {
     "night-city": {
       "title": "夜景都市",
@@ -21,7 +21,7 @@
     "anime-fantasy": {
       "title": "动漫奇幻",
       "description": "动画/游戏感插画、发光森林、奇幻海岸与冒险远景",
-      "count": 8
+      "count": 9
     },
     "cozy-life": {
       "title": "温馨生活",
@@ -346,6 +346,20 @@
       "source_repo": "AbegAshford/rice-walls",
       "source_path": "Aesthetic/15)Blood Moon Over Ruin.png",
       "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/15%29Blood%20Moon%20Over%20Ruin.png",
+      "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
+    },
+    {
+      "file": "ember_city_night.webp",
+      "title": "ember city night",
+      "category": "anime-fantasy",
+      "path": "wallpapers/anime-fantasy/ember_city_night.webp",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 251588,
+      "sha256": "eaf25d6f462dfae3172294fd9dff201ce112d7f0679180bcdd2c1cbb5c31654c",
+      "source_repo": "AbegAshford/rice-walls",
+      "source_path": "Aesthetic/12)Ember City, 3 A.M..jpg",
+      "source_url": "https://github.com/AbegAshford/rice-walls/blob/main/Aesthetic/12%29Ember%20City%2C%203%20A.M..jpg",
       "license": "仓库未声明 LICENSE；按上游说明仅供个人桌面使用"
     },
     {

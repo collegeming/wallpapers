@@ -6,7 +6,7 @@
 | --- | --- | ---: |
 | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | MIT（仓库）；原图版权归原作者 | 10 |
 | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | MIT（仓库）；原图版权归原作者 | 5 |
-| [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | 仓库未声明 LICENSE；按上游说明仅供个人桌面使用 | 12 |
+| [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | 仓库未声明 LICENSE；按上游说明仅供个人桌面使用 | 13 |
 | [ind4skylivey/curated-wallpapers](https://github.com/ind4skylivey/curated-wallpapers) | 上游标注 NOASSERTION；详见上游仓库 | 2 |
 | [ech678/wallpaper-collection](https://github.com/ech678/wallpaper-collection) | 仓库未声明 LICENSE；原图版权归原作者 | 9 |
 
@@ -36,6 +36,7 @@
 | `river.webp` | `nature` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/river.png` |
 | `turquoise_cabin.webp` | `nature` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/art-lake.png` |
 | `blood_moon_ruin.webp` | `anime-fantasy` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/15)Blood Moon Over Ruin.png` |
+| `ember_city_night.webp` | `anime-fantasy` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/12)Ember City, 3 A.M..jpg` |
 | `forest_rider.webp` | `anime-fantasy` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `One Dark/Gaming (BOTW)/od_botw_saddled.jpg` |
 | `glow_forest.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/landscape2.jpg` |
 | `mountains.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/mountains.png` |
