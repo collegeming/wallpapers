@@ -2,7 +2,7 @@
 
 面向平板与桌面环境（Noctalia / Wayland）的个人静态壁纸合集，按风格与内容分类。
 
-当前共 **39 张**，全部为静态图，长边不超过 3840 px。
+当前共 **41 张**，全部为静态图，长边不超过 3840 px。
 
 ![壁纸总览](previews/overview.jpg)
 
@@ -13,7 +13,7 @@
 | 夜景都市 | [`night-city/`](wallpapers/night-city/) | 8 | 霓虹雨夜、城市天际线、街巷与便利店 | [查看](previews/night-city.jpg) |
 | 日式和风 | [`japanese/`](wallpapers/japanese/) | 4 | 富士山、寺社、鸟居、日本街巷与路边小店 | [查看](previews/japanese.jpg) |
 | 自然风光 | [`nature/`](wallpapers/nature/) | 9 | 蓝紫暮色、青绿山谷、森林、湖泊与海岸 | [查看](previews/nature.jpg) |
-| 动漫奇幻 | [`anime-fantasy/`](wallpapers/anime-fantasy/) | 9 | 动画/游戏感插画、发光森林、奇幻海岸与冒险远景 | [查看](previews/anime-fantasy.jpg) |
+| 动漫奇幻 | [`anime-fantasy/`](wallpapers/anime-fantasy/) | 11 | 动画/游戏感插画、发光森林、奇幻海岸与冒险远景 | [查看](previews/anime-fantasy.jpg) |
 | 温馨生活 | [`cozy-life/`](wallpapers/cozy-life/) | 6 | 暮色小屋、河畔村落、咖啡馆、营火、树屋与深夜书桌 | [查看](previews/cozy-life.jpg) |
 | 科幻赛博 | [`scifi-cyber/`](wallpapers/scifi-cyber/) | 1 | 雨夜高架、机械感都市与科幻载具 | [查看](previews/scifi-cyber.jpg) |
 | 星空抽象 | [`space-abstract/`](wallpapers/space-abstract/) | 2 | 宇宙星云与蓝色抽象能量 | [查看](previews/space-abstract.jpg) |
@@ -28,6 +28,7 @@
 - `mountains`：紫红暮色下的陡峭群山；`river`：阳光穿过密林的溪流
 - `ember_city_night`：按用户确认重新收录的平滑版（3840×2160，去除像素块与白点）
 - `dresden_moonlight`：按用户确认采用 High Fidelity 4×→3840×2160 清理版（减轻颗粒/脏感）
+- `tree_nature_castleinsky`：高饱和青绿密林/巨树/花海；`futuristic_ancient_tree`：红橙古树/金黄草地/冷蓝雪山（均为 1920×1080 候选 AI 放大至 3840×2160）
   - 说明：`mountains`、`river` 上游只有 1920×1080，已用 Upscayl 4× 放大到 3840×2160（`mountains` 为 Digital Art、`river` 为 High Fidelity），并同步到仓库与两个容器。
 
 ## 收录原则

@@ -5,7 +5,7 @@
 | 来源仓库 | 许可 | 收录 |
 | --- | --- | ---: |
 | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | MIT（仓库）；原图版权归原作者 | 10 |
-| [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | MIT（仓库）；原图版权归原作者 | 5 |
+| [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | MIT（仓库）；原图版权归原作者 | 7 |
 | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | 仓库未声明 LICENSE；按上游说明仅供个人桌面使用 | 13 |
 | [ind4skylivey/curated-wallpapers](https://github.com/ind4skylivey/curated-wallpapers) | 上游标注 NOASSERTION；详见上游仓库 | 2 |
 | [ech678/wallpaper-collection](https://github.com/ech678/wallpaper-collection) | 仓库未声明 LICENSE；原图版权归原作者 | 9 |
@@ -53,3 +53,6 @@
 | `scifi_carrier_mountain_dusk.jpg` | `scifi-cyber` | [ech678/wallpaper-collection](https://github.com/ech678/wallpaper-collection) | `scifi_carrier_mountain_dusk.jpg` |
 | `cold_star_dawn.webp` | `space-abstract` | [AbegAshford/rice-walls](https://github.com/AbegAshford/rice-walls) | `Aesthetic/04)Cold Star Unfolding.png` |
 | `galaxy_waves.webp` | `space-abstract` | [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) | `Catppuccin/Space & Cosmic/galaxy-waves.jpg` |
+
+| `tree_nature_castleinsky.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/tree-nature-castleinsky.png` |
+| `futuristic_ancient_tree.webp` | `anime-fantasy` | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | `images/futuristicAncientTree.png` |

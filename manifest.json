@@ -1,7 +1,7 @@
 {
   "name": "collegeming/wallpapers",
   "description": "Curated static wallpapers, organised by style and content.",
-  "count": 39,
+  "count": 41,
   "categories": {
     "night-city": {
       "title": "夜景都市",
@@ -21,7 +21,7 @@
     "anime-fantasy": {
       "title": "动漫奇幻",
       "description": "动画/游戏感插画、发光森林、奇幻海岸与冒险远景",
-      "count": 9
+      "count": 11
     },
     "cozy-life": {
       "title": "温馨生活",
@@ -584,6 +584,34 @@
       "source_repo": "SleepyCatHey/CozyPixels",
       "source_path": "Catppuccin/Space & Cosmic/galaxy-waves.jpg",
       "source_url": "https://github.com/SleepyCatHey/CozyPixels/blob/main/Catppuccin/Space%20%26%20Cosmic/galaxy-waves.jpg",
+      "license": "MIT（仓库）；原图版权归原作者"
+    },
+    {
+      "file": "tree_nature_castleinsky.webp",
+      "title": "tree nature castleinsky",
+      "category": "anime-fantasy",
+      "path": "wallpapers/anime-fantasy/tree_nature_castleinsky.webp",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 939448,
+      "sha256": "df4e5214aa2609511d828a8bb4d06ed08a2430460283c0f6367d75b819e3d234",
+      "source_repo": "D3Ext/aesthetic-wallpapers",
+      "source_path": "images/tree-nature-castleinsky.png",
+      "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/tree-nature-castleinsky.png",
+      "license": "MIT（仓库）；原图版权归原作者"
+    },
+    {
+      "file": "futuristic_ancient_tree.webp",
+      "title": "futuristic ancient tree",
+      "category": "anime-fantasy",
+      "path": "wallpapers/anime-fantasy/futuristic_ancient_tree.webp",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 1191628,
+      "sha256": "a82e204f3eaf3a37249b5872697ee205b4e749693c1ad177d27b6f759ff46c7e",
+      "source_repo": "D3Ext/aesthetic-wallpapers",
+      "source_path": "images/futuristicAncientTree.png",
+      "source_url": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/futuristicAncientTree.png",
       "license": "MIT（仓库）；原图版权归原作者"
     }
   ]
